@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="MeshInspector — 3D mesh processing library and application" src="https://meshinspector.com/wp-content/uploads/2024/03/3D-mesh-processing-library.png" width="70%">
+  <img alt="MeshInspector — 3D mesh processing library and application" src="./images/meshinspector-mesh-healer.png" width="70%">
 </p>
 
 # 3D data processing, from SDK to finished application
